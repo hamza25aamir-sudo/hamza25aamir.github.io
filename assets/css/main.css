@@ -4142,3 +4142,15 @@ input, select, textarea {
 		}
 
 	}
+
+/* Keep the featured project thumbnails aligned while cropping panoramic art. */
+#projects .features article .project-preview {
+	aspect-ratio: 16 / 9;
+	overflow: hidden;
+}
+
+#projects .features article .project-preview img {
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+}
